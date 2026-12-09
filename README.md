@@ -74,19 +74,64 @@ Getaround was a peer-to-peer and connected car-sharing marketplace (merged with 
 
 Everything profiled for Getaround is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/getaround/](https://apis.io/providers/getaround/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (11)
 
-- [Getaround Owner API](https://apis.io/apis/getaround/getaround-owner-api/) — Historical partner/owner REST API used by fleet-management integrators (CarSync, FleetWire, Kitts) to sync bookings onto external calendars, block vehicle…
 - [Getaround Connect Blueforce SDK](https://apis.io/apis/getaround/getaround-connect-blueforce-sdk/) — Native iOS (Objective-C) SDK for the Getaround Connect smart-lock hardware fitted to shared vehicles - discovers nearby Connect devices over Bluetooth LE…
+- [Getaround Cars API](https://apis.io/apis/getaround/getaround-cars-api/) — Cars
+- [Getaround Checkouts API](https://apis.io/apis/getaround/getaround-checkouts-api/) — Checkout - data from the end of the rental
+- [Getaround Driver Invoicing Data API](https://apis.io/apis/getaround/getaround-driverinvoicingdata-api/) — Owner to driver invoicing data
+- [Getaround Invoices API](https://apis.io/apis/getaround/getaround-invoices-api/) — Invoices
+- [Getaround Messages API](https://apis.io/apis/getaround/getaround-messages-api/) — The messages endpoints will allow you to send and read rentals messages
+- [Getaround Payouts API](https://apis.io/apis/getaround/getaround-payouts-api/) — Payouts received on your bank account
+- [Getaround Rentals API](https://apis.io/apis/getaround/getaround-rentals-api/) — Car rentals
+- [Getaround Unavailabilities API](https://apis.io/apis/getaround/getaround-unavailabilities-api/) — Car unavailabilities
+- [Getaround Users API](https://apis.io/apis/getaround/getaround-users-api/) — User operations
+- [Getaround Check Ins API](https://apis.io/apis/getaround/getaround-check-ins-api/) — Checkin - data from the start of the rental
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (2)
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Getaround Webhooks](https://apis.io/asyncapis/getaround/getaround-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Getaround Agentic Access](https://apis.io/agentic-access/getaround/getaround-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [car](https://apis.io/schemas/getaround/getaround-car/)
+- [driver_invoicing_data](https://apis.io/schemas/getaround/getaround-driver-invoicing-data/)
+- [invoice](https://apis.io/schemas/getaround/getaround-invoice/)
+- [payout](https://apis.io/schemas/getaround/getaround-payout/)
+- [rental](https://apis.io/schemas/getaround/getaround-rental/)
+- [user](https://apis.io/schemas/getaround/getaround-user/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Getaround Context](https://apis.io/jsonld/getaround/getaround-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Getaround API Rules](https://apis.io/rules/getaround/getaround-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Getaround Authentication](https://apis.io/security/getaround/getaround-authentication/)
 - [Getaround Domain Security](https://apis.io/security/getaround/getaround-domain-security/)
 - [Getaround Vulnerability Disclosure](https://apis.io/security/getaround/getaround-vulnerability-disclosure/)
 
@@ -97,6 +142,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://getaround.com)
 - [Documentation](https://getaround.com/docs/api/owner/v1)
 - [Blog](https://getaround.com/blog/feed)
+- [Trust centre](https://getaround.com/trust)
 - [GitHub](https://github.com/Getaround)
 
 ## API Evangelist rating
