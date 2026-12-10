@@ -104,15 +104,18 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Getaround Agentic Access](https://apis.io/agentic-access/getaround/getaround-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
 - [car](https://apis.io/schemas/getaround/getaround-car/)
+- [checkin](https://apis.io/schemas/getaround/getaround-checkin/)
+- [checkins_index](https://apis.io/schemas/getaround/getaround-checkins-index/)
 - [driver_invoicing_data](https://apis.io/schemas/getaround/getaround-driver-invoicing-data/)
 - [invoice](https://apis.io/schemas/getaround/getaround-invoice/)
 - [payout](https://apis.io/schemas/getaround/getaround-payout/)
 - [rental](https://apis.io/schemas/getaround/getaround-rental/)
+- [unavailabilities_index](https://apis.io/schemas/getaround/getaround-unavailabilities-index/)
 - [user](https://apis.io/schemas/getaround/getaround-user/)
 
 #### JSON-LD (1)
